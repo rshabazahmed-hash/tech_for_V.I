@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rshabazahmed-hash.github.io/tech_for_V.I/sitemap.xml
