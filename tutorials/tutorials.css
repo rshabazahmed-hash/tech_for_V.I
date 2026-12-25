@@ -1,0 +1,5 @@
+/* Used only by the pages in /tutorials/. Nothing here changes the rest of the site. */
+.card h2{font-size:1.35rem;margin-top:0}
+.card h2 a{text-decoration:none}
+.small{font-size:1rem;color:var(--muted);margin-top:0}
+.container article{max-width:46rem}
