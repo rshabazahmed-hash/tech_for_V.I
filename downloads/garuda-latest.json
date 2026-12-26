@@ -1,12 +1,12 @@
 {
   "app": "Garuda",
   "package": "com.vijay.garuda",
-  "versionName": "1.47",
-  "versionCode": 48,
+  "versionName": "1.48",
+  "versionCode": 49,
   "apkUrl": "https://rshabazahmed-hash.github.io/tech_for_V.I/downloads/garuda-latest.apk",
-  "sizeBytes": 19317625,
-  "sha256": "e45f36fce73e5c715260270940d7534cc0bdc6756e3f638e28694f3b14fef9a7",
+  "sizeBytes": 19711116,
+  "sha256": "14676dd3f5d2a15744ead7bd2b48ef386634c302d3732c3d422de7611c980461",
   "publishedAt": "2026-12-26",
-  "notes": "The train now has a real photograph that moves with the run. Quests, screen-off play, ride with a friend and the update check are in as before.",
+  "notes": "All five vehicles now show a real photograph that moves with the run. Quests, screen-off play, ride with a friend and the update check are in as before.",
   "minSdk": 21
 }
