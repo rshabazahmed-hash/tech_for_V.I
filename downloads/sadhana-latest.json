@@ -2,11 +2,11 @@
   "app": "Sadhana",
   "package": "com.vijay.sadhana",
   "versionName": "6.0",
-  "versionCode": 44,
+  "versionCode": 45,
   "apkUrl": "https://rshabazahmed-hash.github.io/tech_for_V.I/downloads/sadhana-latest.apk",
-  "sizeBytes": 3352980,
-  "sha256": "513714fd616299ecc1cdd5396e09f7b09aacc1899fcfe65d8430a0243b3dcf79",
+  "sizeBytes": 3353269,
+  "sha256": "8c2b51b7026c7c375ee070388f6b51fcbfc3330f0e9590144a82d0b6f1cb4cd0",
   "publishedAt": "2026-12-26",
-  "notes": "Learn tab rebuilt: English grammar 38 lessons, Kannada grammar 28 lessons on the Karnataka exam syllabus, computer course fully bilingual, and every lesson checked against sources.",
+  "notes": "Settings now says where updates are checked, About names it too, and the Learn tab carries the rebuilt courses.",
   "minSdk": 21
 }
