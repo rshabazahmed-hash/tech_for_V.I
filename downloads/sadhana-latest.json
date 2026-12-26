@@ -1,0 +1,12 @@
+{
+  "app": "Sadhana",
+  "package": "com.vijay.sadhana",
+  "versionName": "6.0",
+  "versionCode": 40,
+  "apkUrl": "https://rshabazahmed-hash.github.io/tech_for_V.I/downloads/sadhana-latest.apk",
+  "sizeBytes": 3231672,
+  "sha256": "8b44a19a8e70cb2160972f54e1854f919bf22c972e843d450c3f9031b9a74436",
+  "publishedAt": "2026-12-26",
+  "notes": "Learn tab with five courses, listen mode, interview practice, and four bug fixes.",
+  "minSdk": 21
+}
