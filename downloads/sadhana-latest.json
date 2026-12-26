@@ -2,11 +2,11 @@
   "app": "Sadhana",
   "package": "com.vijay.sadhana",
   "versionName": "6.0",
-  "versionCode": 45,
+  "versionCode": 46,
   "apkUrl": "https://rshabazahmed-hash.github.io/tech_for_V.I/downloads/sadhana-latest.apk",
-  "sizeBytes": 3353269,
-  "sha256": "8c2b51b7026c7c375ee070388f6b51fcbfc3330f0e9590144a82d0b6f1cb4cd0",
+  "sizeBytes": 3376847,
+  "sha256": "019d48e3d007bcc7cff448019adea210aca2193723433ae12e6fc0505b5f976b",
   "publishedAt": "2026-12-26",
-  "notes": "Settings now says where updates are checked, About names it too, and the Learn tab carries the rebuilt courses.",
+  "notes": "All five Learn tab courses rebuilt and fully bilingual, with AI chapters, and the screen reader steps corrected.",
   "minSdk": 21
 }
