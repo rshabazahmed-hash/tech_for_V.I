@@ -1,11 +1,11 @@
 {
   "app": "Garuda",
   "package": "com.vijay.garuda",
-  "versionName": "1.44",
-  "versionCode": 45,
+  "versionName": "1.45",
+  "versionCode": 46,
   "apkUrl": "https://rshabazahmed-hash.github.io/tech_for_V.I/downloads/garuda-latest.apk",
   "sizeBytes": 19166003,
-  "sha256": "78dde2b40bf4a9c66fd15fb93cac46b41531faafa58068a53c972f54fde3e906",
+  "sha256": "1951a83ae30ed20b3d7a26a31f64ec3c85937dc6e39a4581c4384277afbd4551",
   "publishedAt": "2026-12-26",
   "notes": "Quests, play with the screen off, ride with a friend, the letter city chooser, and the app checks for its own updates.",
   "minSdk": 21
