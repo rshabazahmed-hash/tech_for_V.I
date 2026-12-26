@@ -1,12 +1,12 @@
 {
   "app": "Garuda",
   "package": "com.vijay.garuda",
-  "versionName": "1.38",
-  "versionCode": 39,
-  "apkUrl": "https://github.com/vijaybv83-hue/Garuda/releases/download/v1.38/Garuda-v1.38-db3b88da.apk",
-  "sizeBytes": 19137331,
-  "sha256": "0d86b8d7ce721bb37afcc3ba4d6f5f94780e42b87c5163475cec0a82711c9563",
-  "publishedAt": "2026-12-21",
-  "notes": "Voice search for places, a city list with real check boxes, and your recent places at the top.",
+  "versionName": "1.44",
+  "versionCode": 45,
+  "apkUrl": "https://rshabazahmed-hash.github.io/tech_for_V.I/downloads/garuda-latest.apk",
+  "sizeBytes": 19166003,
+  "sha256": "78dde2b40bf4a9c66fd15fb93cac46b41531faafa58068a53c972f54fde3e906",
+  "publishedAt": "2026-12-26",
+  "notes": "Quests, play with the screen off, ride with a friend, the letter city chooser, and the app checks for its own updates.",
   "minSdk": 21
 }
